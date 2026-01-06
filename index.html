@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Crypto Market</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <h1><a href="/">Crypto Market Table</a></h1>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by name or symbol" />
+    <button onclick="searchCrypto()">Search</button>
+    <button onclick="sortByMarketCap()">Sort by Market Cap</button>
+    <button onclick="sortByChange()">Sort by % Change</button>
+  </div>
+
+  <table>
+    
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="index.js"></script>
+</body>
+</html>
